@@ -1,0 +1,8 @@
+# Project settings for Mistral Vibe in this repository. Merged over
+# ~/.vibe/config.toml, so only settings that differ for this repo belong here.
+# Repository instructions live in AGENTS.md, which Vibe loads on top of its
+# built-in system prompt.
+
+# The repository's commit rules forbid AI attribution (see AGENTS.md); this
+# stops Vibe from asking for a Co-Authored-By trailer.
+include_commit_signature = false

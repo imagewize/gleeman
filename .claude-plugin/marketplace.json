@@ -1,0 +1,15 @@
+{
+  "name": "gleeman",
+  "owner": {
+    "name": "Imagewize",
+    "url": "https://imagewize.com"
+  },
+  "description": "Gleeman: content, marketing and sales skills and agents for AI coding agents (Mistral Vibe / Claude Code) — the travelling storytellers' toolbox, split from windfinder. By Imagewize.",
+  "plugins": [
+    {
+      "name": "gleeman",
+      "source": "./claude-code",
+      "description": "Content, marketing and sales skills and agents for Claude Code and Mistral Vibe: SEO and AI-search optimization, copywriting, CRO, landing pages, cold email, LinkedIn and Upwork. Split from windfinder (imagewize/windfinder#210); theme building stays in the windfinder plugin."
+    }
+  ]
+}

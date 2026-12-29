@@ -1,0 +1,13 @@
+{
+  "name": "gleeman",
+  "version": "1.0.0",
+  "description": "Content, marketing and sales skills and agents for Claude Code and Mistral Vibe: SEO and AI-search optimization, copywriting, CRO, landing pages, cold email, LinkedIn and Upwork. The travelling storytellers' toolbox, split from windfinder.",
+  "author": {
+    "name": "Imagewize",
+    "url": "https://imagewize.com"
+  },
+  "homepage": "https://github.com/imagewize/gleeman",
+  "repository": "https://github.com/imagewize/gleeman",
+  "license": "MIT",
+  "keywords": ["seo", "ai-search", "copywriting", "cro", "landing-page", "cold-email", "linkedin", "upwork", "content-marketing"]
+}
