@@ -4,7 +4,7 @@ description: "Traditional on-page and technical SEO audit of a blog post, page, 
 user-invocable: true
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   source: "imagewize/gleeman (original, split from windfinder, authored 2026-11-05)"
 ---
 

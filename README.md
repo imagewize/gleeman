@@ -68,4 +68,4 @@ Skills by area: SEO, AI search & CRO (6) · Content & copy (5) · Outreach & sal
 
 ## License
 
-[MIT](LICENSE.md) © Imagewize. Most skills are adapted from open-source collections and keep their own licenses (MIT, one Apache-2.0): see [credits](docs/credits.md) and [NOTICE.md](NOTICE.md).
+[MIT](LICENSE.md) © Imagewize. Most skills are adapted from open-source collections and keep their own MIT licenses: see [credits](docs/credits.md) and [NOTICE.md](NOTICE.md).

@@ -4,7 +4,7 @@ description: "Analyze SERP competition before drafting content — who ranks on 
 user-invocable: true
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   source: "imagewize/gleeman (original, split from windfinder; method borrows from aaron-he-zhu/aaron-marketing-skills serp-analysis, Apache-2.0, no text or code copied)"
 ---
 

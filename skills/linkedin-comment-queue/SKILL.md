@@ -4,7 +4,7 @@ description: "Work the LinkedIn soft-funnel by hand — find the next post to co
 user-invocable: true
 license: MIT
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
   source: "imagewize/gleeman (original, split from windfinder, authored 2026-11-05)"
 ---
 

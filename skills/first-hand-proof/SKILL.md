@@ -4,7 +4,7 @@ description: "Add first-hand, original details to content — a test you ran, so
 user-invocable: true
 license: MIT
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
   source: "imagewize/gleeman (original, split from windfinder, authored 2026-11-05)"
 ---
 

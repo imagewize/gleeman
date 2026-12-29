@@ -10,7 +10,7 @@ allowed-tools:
   - todo
   - upwork
 metadata:
-  version: "1.0.1"
+  version: "1.0.2"
   source: "imagewize/gleeman (original, split from windfinder)"
 ---
 
@@ -379,7 +379,8 @@ be asserted, not verified.
 ## Setup
 
 **Install.** The skill ships in two places: the Claude Code plugin
-(`/plugin install windfinder@windfinder`, invoked as `windfinder:upwork-proposal`)
+(`/plugin install gleeman --marketplace imagewize/gleeman`, invoked as
+`gleeman:upwork-proposal`)
 and `skills/upwork-proposal/` for Vibe, which finds it through `skill_paths` in
 `~/.vibe/config.toml`. If the project has its own skill of the same name, use that
 one.
