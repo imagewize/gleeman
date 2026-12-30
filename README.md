@@ -7,7 +7,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/imagewize/gleeman?style=flat&color=yellow)](https://github.com/imagewize/gleeman/stargazers)
 [![Mistral Vibe](https://img.shields.io/badge/Mistral-Vibe-FA520F)](https://docs.mistral.ai/vibe/)
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-D97757)](#claude-code)
-[![Skills](https://img.shields.io/badge/skills-18-brightgreen)](docs/skills.md)
+[![Skills](https://img.shields.io/badge/skills-19-brightgreen)](docs/skills.md)
 [![Agents](https://img.shields.io/badge/agents-3-brightgreen)](docs/agents.md)
 [![Windfinder](https://img.shields.io/badge/split-from-windfinder-orange)](https://github.com/imagewize/windfinder)
 
@@ -57,10 +57,10 @@ More on the agents: [docs/agents.md](docs/agents.md).
 
 | Kind | Count | |
 |------|:-----:|---|
-| [Skills](docs/skills.md) | 18 | Slash commands that research, draft, audit and clean content and outreach (Vibe and Claude Code) |
+| [Skills](docs/skills.md) | 19 | Slash commands that research, draft, audit and clean content and outreach (Vibe and Claude Code) |
 | [Agents](docs/agents.md) | 3 | Role profiles for `vibe --agent NAME`, each with a spawnable subagent copy, plus generated Claude Code subagents |
 
-Skills by area: SEO, AI search & CRO (6) · Content & copy (5) · Outreach & sales (5) · Publishing hygiene & browser tooling (2). The full pipeline: [docs/skills.md](docs/skills.md).
+Skills by area: SEO, AI search & CRO (6) · Content & copy (5) · Outreach & sales (6) · Publishing hygiene & browser tooling (2). The full pipeline: [docs/skills.md](docs/skills.md).
 
 ## Documentation
 
