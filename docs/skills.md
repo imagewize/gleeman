@@ -32,6 +32,7 @@ Skills run inside your project with Vibe's tools and are invoked as slash comman
 | [`/linkedin-comment-queue`](../skills/linkedin-comment-queue/SKILL.md) | Manual LinkedIn soft-funnel: find posts to comment on, draft comments, decide follow/connect. | Imagewize |
 | [`/linkedin-content-planner`](../skills/linkedin-content-planner/SKILL.md) | Weekly LinkedIn plan: 2-5 posts from pillar mix + hook formulas + posting windows, a recycling slot for proven posts, daily comment targets. Manual only. | sergebulaev |
 | [`/linkedin-post-writer`](../skills/linkedin-post-writer/SKILL.md) | Draft or repurpose one LinkedIn post: goal-picked hook formula, 2026 feed heuristics, AI-tell scrub, alt text, approval card. Manual only. | sergebulaev |
+| [`/wp-site-recon`](../skills/wp-site-recon/SKILL.md) | Read-only recon of an existing WordPress site from its public URL — domain/hosting, theme and plugin stack, theme upkeep, URL history, page snapshot — before quoting a rebuild or takeover. | Imagewize |
 
 ## Publishing hygiene & browser tooling
 

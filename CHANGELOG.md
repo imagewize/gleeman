@@ -5,6 +5,12 @@ All notable changes to the gleeman repository will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- New skill `wp-site-recon` 1.0.0 ([#3](https://github.com/imagewize/gleeman/issues/3)): read-only recon of an existing WordPress site from its public URL — domain and hosting (WHOIS, nameservers, certificate expiry), stack (WordPress version, parent/child theme, classic vs block theme, plugins from page source, `readme.txt` and `/wp-json/` namespaces), theme upkeep, Wayback URL history and a saved page snapshot — before quoting a rebuild, migration or takeover. Complements `seo-audit`, `ai-seo` and `serp-check`.
+
 ## [1.0.0] - 2026-12-29
 
 ### Added
