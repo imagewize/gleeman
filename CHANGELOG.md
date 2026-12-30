@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-30
+
 ### Added
 
 - New skill `wp-site-recon` 1.0.0 ([#3](https://github.com/imagewize/gleeman/issues/3)): read-only recon of an existing WordPress site from its public URL — domain and hosting (WHOIS, nameservers, certificate expiry), stack (WordPress version, parent/child theme, classic vs block theme, plugins from page source, `readme.txt` and `/wp-json/` namespaces), theme upkeep, Wayback URL history and a saved page snapshot — before quoting a rebuild, migration or takeover. Complements `seo-audit`, `ai-seo` and `serp-check`.
