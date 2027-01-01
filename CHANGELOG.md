@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.1] - 2027-01-02
+
 ### Changed
 
 - `real-browser-control` 1.4.1: names the fork `imagewize/real-browser-mcp` as the fallback for the install, at the same audited commit, for when the upstream repository is deleted.
