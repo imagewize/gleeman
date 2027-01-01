@@ -25,7 +25,7 @@ BSD-2/3-Clause, Unlicense or public domain may be imported. Windfinder's full re
 | `MengTo/Skills` | MIT | LICENSE fetched | `ef5f85130d083d33e08cb19f6ee23cdde2d406ab` (main) | web design (landing-page) |
 | `guillaumemeyer/watermarks-remover` | MIT | LICENSE fetched at pinned commit, 2026-11-05 | `5a62be6338d2812372b1da440e55c82922f97d53` (main) | invisible Unicode / AI-mark handling |
 | `aaron-he-zhu/aaron-marketing-skills` | Apache-2.0 | LICENSE fetched at pinned commit, 2026-11-05 | `a285188d99663e2825dc79832ba898ca890f39a1` (main) | reference only: serp-analysis method |
-| `ofershap/real-browser-mcp` | MIT | LICENSE fetched at pinned commit + GitHub API, 2026-11-09 | `173c964c3df3ea247a7b65ef519f664771709f12` (main) | real-browser agent-control skill (MCP server + Chrome extension) |
+| `ofershap/real-browser-mcp` | MIT | LICENSE fetched at pinned commit + GitHub API, 2026-11-09 | `173c964c3df3ea247a7b65ef519f664771709f12` (main) | real-browser agent-control skill (MCP server + Chrome extension). Fallback if it is deleted: the fork `imagewize/real-browser-mcp` |
 | `sergebulaev/linkedin-skills` | MIT | LICENSE fetched at pinned commit + GitHub API, 2026-11-16 | `8f8bc4b40a2d5419b2dcf898772b85712cfbdf41` (main) | LinkedIn content planning, post writing, repurposing, hook formulas |
 
 ### Reference-only (never import)

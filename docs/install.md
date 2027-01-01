@@ -25,7 +25,7 @@ command = "node"
 args = ["/Users/you/code/real-browser-mcp/mcp-server/dist/index.js"]
 ```
 
-Recommended install of the server + extension is from the pinned source: clone `github.com/ofershap/real-browser-mcp`, `git checkout 173c964c3df3ea247a7b65ef519f664771709f12`, `npm install && npm run build`, then load `extension/` unpacked. For sessions where the MCP server is not (yet) registered in the agent's MCP config, `scripts/real-browser-driver.mjs` is a direct stdio driver for the same server (see `scripts/examples/social-feed.example.mjs`). Full steps, tool table and guardrails: [skills/real-browser-control/SKILL.md](../skills/real-browser-control/SKILL.md).
+Recommended install of the server + extension is from the pinned source: clone `github.com/ofershap/real-browser-mcp` (if it is deleted: the fork `github.com/imagewize/real-browser-mcp`, same commit), `git checkout 173c964c3df3ea247a7b65ef519f664771709f12`, `npm install && npm run build`, then load `extension/` unpacked. For sessions where the MCP server is not (yet) registered in the agent's MCP config, `scripts/real-browser-driver.mjs` is a direct stdio driver for the same server (see `scripts/examples/social-feed.example.mjs`). Full steps, tool table and guardrails: [skills/real-browser-control/SKILL.md](../skills/real-browser-control/SKILL.md).
 
 ## Project instructions: AGENTS.md, not a system prompt
 
