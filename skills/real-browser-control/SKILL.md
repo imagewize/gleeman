@@ -4,7 +4,7 @@ description: "Drive the user's real, logged-in Chrome from the agent via Real Br
 user-invocable: true
 license: MIT
 metadata:
-  version: "1.4.0"
+  version: "1.4.1"
   source: "github.com/ofershap/real-browser-mcp skills/real-browser-control @ 173c964c3df3ea247a7b65ef519f664771709f12 (MIT, LICENSE copied alongside)"
 ---
 
@@ -35,6 +35,8 @@ Two parts: the MCP server (local stdio process) and the Chrome extension (execut
    npm --prefix ~/code/real-browser-mcp install
    npm --prefix ~/code/real-browser-mcp run build
    ```
+
+   Is that repository gone? Clone the fork `https://github.com/imagewize/real-browser-mcp.git` instead and check out the same commit. The fork's newer commits are not audited.
 
 2. Load the extension from source:
    - Open `chrome://extensions`, enable **Developer mode** (toggle, top right).
